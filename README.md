@@ -15,4 +15,4 @@ This dashboard provides insights into employee attrition trends.
 - Plotly
 
 ## Live Demo
-[Add your deployed link here]
+https://hr-attrition-dashboard-dyh3cc4old5regahnlrdkb.streamlit.app/
